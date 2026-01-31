@@ -1,0 +1,5 @@
+{
+  "name": "Copy of HabitQuest: RPG Habit Tracker",
+  "description": "A gamified habit tracker where you plan quests for the next day, earn XP for completions, and lose health (XP) for missed goals. Featuring an AI Dungeon Master to coach you through your journey.",
+  "requestFramePermissions": []
+}
